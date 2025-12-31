@@ -201,8 +201,15 @@ For complete documentation, see:
 ├── config.yaml                        # Pipeline configuration
 ├── fall_detection_demo.py             # Demo with synthetic data
 ├── analyze_results.py                 # Results analysis tool
+├── realtime_fall_detector.py          # Real-time detection module
+├── visualize_results.py               # Generate plots and charts
+├── test_pipeline.py                   # Unit tests
 ├── requirements_fall_detection.txt    # Python dependencies
-└── FALL_DETECTION_README.md           # Detailed documentation
+│
+├── FALL_DETECTION_README.md           # Detailed documentation
+├── TUTORIAL.md                        # Step-by-step guide
+├── QUICK_REFERENCE.md                 # Quick reference card
+└── IMPLEMENTATION_SUMMARY.md          # Implementation details
 ```
 
 ## 🤝 Contributing

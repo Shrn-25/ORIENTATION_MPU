@@ -23,6 +23,8 @@ python3 analyze_results.py --results-dir demo_results
 | `fall_detection_pipeline.py` | Main pipeline | Run research analysis |
 | `fall_detection_demo.py` | Generate test data | Try before real data |
 | `analyze_results.py` | Analyze outputs | After pipeline completes |
+| `realtime_fall_detector.py` | Real-time detection | Deploy trained model |
+| `visualize_results.py` | Generate plots | Create charts/graphs |
 | `test_pipeline.py` | Verify installation | After setup |
 | `config.yaml` | Configure pipeline | Customize parameters |
 
@@ -48,6 +50,15 @@ python3 test_pipeline.py
 
 # Generate demo data
 python3 fall_detection_demo.py
+
+# Real-time detection demo
+python3 realtime_fall_detector.py --demo
+
+# Generate visualizations
+python3 visualize_results.py --results-dir results
+
+# Generate specific plot
+python3 visualize_results.py --plot confusion
 ```
 
 ---
