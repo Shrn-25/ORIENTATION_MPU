@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Fall Detection Pipeline outputs
+results/
+demo_results/
+synthetic_fall_dataset/
+config_demo.yaml
+*.log
+
+# Extracted windows (debug)
+extracted_windows/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (add dataset paths here)
+*.csv
+*.txt
+# But keep README and requirements files
+!README*.md
+!requirements*.txt
+!*.pde
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Temporary files
+*.tmp
+*.bak
